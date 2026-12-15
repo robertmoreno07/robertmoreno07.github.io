@@ -1,1 +1,65 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Digital Business Suite | Robert Moreno</title><link rel="stylesheet" href="style.css"></head><body><main class="wrap article"><a href="index.html">← Back to portfolio</a><section><p class="eyebrow">INDEPENDENT PROJECT / DECEMBER 2026</p><h1>Digital Business Suite</h1><p>Working local prototype · v0.2 development</p><h2>Problem</h2><p>Small businesses need repeatable ways to produce content without relying on complex editing workflows. This project explores an instruction-driven interface for common video operations.</p><h2>Architecture</h2><div class="diagram"><div>Streamlit upload and instructions</div><b>↓</b><div>FFprobe metadata + rule-based editing plan</div><b>↓</b><div>Validation and explicit approval</div><b>↓</b><div>FFmpeg local rendering and MP4 export</div></div><h2>Implementation & evidence</h2><ul><li>Built a single-clip video editor with trimming and vertical, landscape and square output formats.</li><li>Added a structured instruction planner with bounds checking and rejection of unsupported requests.</li><li>Verified seven automated planner tests on Windows; preserved the development checkpoint in Git.</li><li>Established sprint documentation, backlog and technical decision tracking.</li></ul><h2>Current limitations & roadmap</h2><p>The planner is rule-based, not connected to a live AI model. Scene understanding, multi-clip editing, social publishing and isolated customer accounts are not implemented. Future work will explore model integration and broader content workflows.</p><p>Source code is private while the product is under development. This case study describes implemented functionality without exposing proprietary code or private media.</p></section></main></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Digital Business Suite v0.3.0: a local-first video editing prototype with structured plans, validation, human approval, and local export.">
+  <meta property="og:title" content="Digital Business Suite v0.3.0 | Robert Moreno">
+  <meta property="og:description" content="A local-first prototype with structured editing plans, validation, human approval, and local video export.">
+  <meta property="og:type" content="article">
+  <title>Digital Business Suite v0.3.0 | Robert Moreno</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <main id="main-content" class="wrap article">
+    <a class="back-link" href="index.html">← Back to portfolio</a>
+    <section aria-labelledby="page-title">
+      <p class="eyebrow">INDEPENDENT PROJECT / DECEMBER 2026</p>
+      <h1 id="page-title">Digital Business Suite</h1>
+      <p class="hero-lede">Local prototype · v0.3.0</p>
+
+      <div class="release-highlights" aria-label="v0.3.0 release and test results">
+        <div><strong>v0.3.0</strong><span>Release</span></div>
+        <div><strong>25</strong><span>Automated tests passed</span></div>
+        <div><strong>6</strong><span>Windows manual regression tests passed</span></div>
+      </div>
+
+      <h2>Problem</h2>
+      <p>Small businesses need repeatable ways to produce content without relying on complex editing workflows. This project explores an instruction-driven interface for common video operations.</p>
+
+      <h2>Project ownership</h2>
+      <ul class="ownership-list">
+        <li>Product planning</li>
+        <li>Architecture decisions</li>
+        <li>AI-assisted development</li>
+        <li>Quality assurance</li>
+        <li>Sprint management</li>
+        <li>Release management</li>
+      </ul>
+
+      <h2>Implemented architecture</h2>
+      <p>The prototype uses local and mock provider paths. Live AI provider integration remains disabled.</p>
+      <ol class="diagram" aria-label="Digital Business Suite v0.3.0 workflow">
+        <li>Instructions submitted through the Streamlit interface</li>
+        <li>Local and mock provider architecture</li>
+        <li>Structured editing plan and validation</li>
+        <li>Explicit human approval required before rendering</li>
+        <li>Local video processing with FFmpeg and MP4 export</li>
+      </ol>
+
+      <h2>Implemented in v0.3.0</h2>
+      <ul>
+        <li>Structured editing plans with bounds checking and rejection of unsupported requests.</li>
+        <li>Local and mock provider architecture; no live AI provider integration.</li>
+        <li>Explicit human approval before rendering.</li>
+        <li>Local video processing and MP4 export.</li>
+      </ul>
+
+      <h2>Planned capabilities and limitations</h2>
+      <p>Live AI integration remains disabled. Scene understanding, multi-clip editing, social publishing, and isolated customer accounts are not implemented and remain planned capabilities.</p>
+      <p>Source code is private while the product is under development. This case study describes implemented functionality without exposing proprietary code or private media.</p>
+    </section>
+  </main>
+</body>
+</html>
