@@ -1,10 +1,21 @@
 # Project state
 
-**As of:** 2026-12-15
+**As of:** 2026-12-16
 
-**Status:** Portfolio v1.0.0 release candidate prepared; owner approval and public-disclosure review complete. Final release execution is pending.
+**Status:** Portfolio v1.0.0 was successfully released. Sprint 2 implementation and final local validation are complete. The owner reports 14/14 manual browser acceptance tests passed, confirms all five approval items, and approves publication following final release validation. No validation blockers remain; release execution is outside this task.
 
-## Current baseline
+## Sprint 2 update
+
+- Target release: v1.1.0 on `feature/portfolio-sprint-2`.
+- The existing “AdTech & Programmatic Technology Leader” headline remains. The hero now uses the approved sprint introduction and supporting paragraph.
+- Replaced the compact metrics strip with one Career Highlights section covering 10+ years in AdTech, $10M+ annual campaign spend managed at Univision, proprietary platform development, advertising-stack modernization, and independent product development through Digital Business Suite.
+- Homepage order is Hero, Career Highlights, Projects and Case Studies, Core Competencies, Professional Experience, Education, and Contact. Navigation follows this hierarchy.
+- Existing project and case-study content and links remain in place; professional case studies still precede Digital Business Suite. Existing `#home`, `#projects`, `#experience`, `#skills`, and `#contact` anchors are retained; `#highlights` and `#education` are added.
+- Education is presented in a compact homepage section outside Core Competencies. The resume summary aligns with the revised positioning without changing job facts.
+- Owner-reported manual browser acceptance: 14/14 passed. All five owner approval items are confirmed; publication is approved following final release validation.
+- Final local checks passed for all five HTML pages, metadata, navigation, local links and fragments, unique IDs, accessibility markup, section/project ordering, requested hero copy, CSS delimiter integrity, whitespace, and sensitive-information patterns. No dependencies or external AI API calls were used. The v1.1.0 tag is absent locally and remotely; creating it and other release actions are intentionally outside this task. No Sprint 2 publication, commit, tag, or push was performed.
+
+## Sprint 1 baseline (historical; as of 2026-12-15)
 
 - Static GitHub Pages portfolio with `index.html`, `resume.html`, three project case-study pages, shared `style.css`, and `headshot.jpg`.
 - The homepage headline is “AdTech & Programmatic Technology Leader.” Its introduction emphasizes advertising technology, product development, technical operations, client success, and cross-functional delivery.

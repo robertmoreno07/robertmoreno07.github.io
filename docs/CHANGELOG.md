@@ -1,5 +1,24 @@
 # Changelog
 
+## 2026-12-16 — Portfolio Sprint 2 v1.1.0 release preparation
+
+- Recorded owner-reported manual browser acceptance of 14/14 tests and confirmation of all five owner approval items.
+- Recorded publication approval following final release validation.
+- Recorded 2.21 AIC of Sprint 2 implementation session usage as owner-reported; no additional usage was estimated.
+- Final local validation completed with no validation blockers. The v1.1.0 tag is absent locally and remotely; no commit, tag, push, or publication was performed.
+
+## 2026-12-16 — Portfolio Sprint 2 implementation
+
+- Retained the leadership headline, refreshed the hero introduction, and replaced the metrics strip with a five-item Career Highlights section using the supplied verified claims.
+- Reordered homepage sections and navigation; added a compact education section while preserving project case-study links, content, and order.
+- Aligned the resume summary with the new positioning without changing career facts.
+- Updated Sprint 2 planning, acceptance criteria, project state, decision, and cost records; preserved Sprint 1 history.
+- Local structural checks passed on all five HTML pages, including metadata, navigation, links, IDs, accessibility markup, section order, and CSS delimiter integrity. Manual browser QA remains pending; owner approval is required before publication. No commit, tag, push, or publication was performed.
+
+## 2026-12-16 — Portfolio v1.0.0 release confirmation
+
+- Recorded the owner-provided confirmation that v1.0.0 was successfully released. Sprint 2 does not modify or recreate that release.
+
 ## 2026-12-15 — Portfolio v1.0.0 release preparation
 
 - Recorded owner approval of career facts, standardized “Media Tradecraft” naming, public disclosure of the paused external-user integration statement, all three case studies, and portfolio publication.

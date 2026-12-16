@@ -2,6 +2,22 @@
 
 Record consequential project choices here. Add new entries at the top with date, decision, rationale, and consequences.
 
+## 2026-12-16 — Sprint 2 owner acceptance and release readiness
+
+**Decision:** Record owner-reported completion of 14/14 manual browser acceptance tests and confirmation of all five approval items. Publication is approved following final release validation.
+
+**Rationale:** Capture the owner's acceptance and conditional publication authorization for the v1.1.0 candidate without performing release actions.
+
+**Consequences:** Record 2.21 AIC as owner-reported Sprint 2 implementation session usage; do not estimate additional usage. No validation blockers remain after the final checks. The v1.1.0 tag is absent locally and remotely; commit, tag, push, and publication remain outside this task.
+
+## 2026-12-16 — Sprint 2 career positioning and homepage hierarchy
+
+**Decision:** Retain the approved AdTech leadership headline, use the Sprint 2 introduction, replace the compact metrics strip with one Career Highlights section, and order professional case studies and competencies before detailed experience. Present education separately and align the resume summary.
+
+**Rationale:** Bring owner-verified career evidence and project work forward in support of career conversion, without duplicating metrics or changing the static site architecture.
+
+**Consequences:** Use only the career claims supplied as verified for this sprint; keep all existing case-study content and links. At implementation handoff, manual browser QA and owner approval remained required; subsequent owner acceptance is recorded above. No commit, tag, push, or publication is part of this sprint implementation.
+
 ## 2026-12-15 — v1.0.0 release designation
 
 **Decision:** Designate the prepared portfolio release as v1.0.0.

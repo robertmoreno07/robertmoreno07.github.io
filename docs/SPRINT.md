@@ -1,4 +1,32 @@
-# Portfolio Sprint 1
+# Portfolio Sprint 2 — Career Positioning and Conversion
+
+**Target release:** v1.1.0
+**Branch:** `feature/portfolio-sprint-2`
+**Goal:** Sharpen career positioning, surface verified highlights earlier, and improve conversion through a clearer homepage hierarchy while retaining the static architecture and dark identity.
+
+**Current phase:** Implementation and final local validation are complete. The owner reports 14/14 manual browser acceptance tests passed and confirms all five approval items; publication is approved following final release validation. Release execution is outside this task; the previously released v1.0.0 remains unchanged.
+
+## Sprint 2 objectives
+
+- Retain “AdTech & Programmatic Technology Leader” and use the approved hero introduction and supporting paragraph.
+- Present five substantiated career highlights without a separate duplicate metrics section.
+- Reorder the homepage to Hero, Career Highlights, Projects and Case Studies, Core Competencies, Professional Experience, Education, and Contact.
+- Keep professional case studies ahead of Digital Business Suite and preserve case-study content and links.
+- Present education in its own compact homepage section; update navigation and anchors to match the new hierarchy.
+- Align the resume summary with the new positioning without changing verified career facts.
+- Validate metadata, navigation anchors, links, unique IDs, accessibility markup, and CSS integrity; distinguish these checks from manual browser QA.
+
+## Sprint 2 scope and release controls
+
+In scope: homepage content hierarchy, navigation, compact education content, resume summary alignment, responsive styling, and relevant project documentation.
+
+Out of scope: changing the static GitHub Pages architecture, adding dependencies, modifying Digital Business Suite source, fabricating claims, external AI calls, and committing, tagging, pushing, or publishing.
+
+Owner approval for the Sprint 2 presentation is confirmed, with publication authorized following final validation. No commit, tag, push, or publication is performed during this preparation. See `docs/ACCEPTANCE_CRITERIA.md` for the completion and release checklist.
+
+## Sprint 1 record (preserved)
+
+The following section records the original Sprint 1 scope and release-preparation status; later release confirmation is recorded in `docs/CHANGELOG.md`.
 
 **Goal:** Improve the portfolio as a credible, accessible, mobile-friendly presentation of senior AdTech and programmatic experience, while establishing a safe and scalable approach to technical project case studies.
 

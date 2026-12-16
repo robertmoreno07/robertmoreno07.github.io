@@ -1,5 +1,32 @@
 # Acceptance criteria
 
+## Sprint 2 — Career Positioning and Conversion
+
+### Content and structure
+
+- [x] Retain the headline “AdTech & Programmatic Technology Leader” and use the specified hero introduction and supporting paragraph.
+- [x] Present the five supplied career highlights: 10+ years in AdTech; $10M+ annual spend managed at Univision; proprietary platform development; advertising-stack modernization and exchange integrations; and independent product development through Digital Business Suite.
+- [x] Use one Career Highlights section rather than a duplicate metrics section.
+- [x] Order the homepage Hero, Career Highlights, Projects and Case Studies, Core Competencies, Professional Experience, Education, and Contact.
+- [x] Keep professional case studies before Digital Business Suite and preserve existing case-study content and links.
+- [x] Present education separately from Core Competencies and update navigation order and section anchors.
+- [x] Align the resume summary without changing verified career facts.
+
+### Automated local structural validation
+
+- [x] `git diff --check` passes.
+- [x] Local structural checks pass for metadata, navigation anchors, internal links, unique IDs, accessibility markup, and CSS integrity.
+
+### Manual QA and publication
+
+- [x] Owner reports all 14 manual browser acceptance tests passed (14/14).
+- [x] Owner confirms all five approval items for Sprint 2.
+- [x] Publication is approved following final release validation.
+- [x] No commit, tag, push, or publication occurs as part of this preparation.
+- [x] Final release validation completed; no validation blockers remain. The v1.1.0 tag is absent locally and remotely; tag creation and other release actions remain outside this task.
+
+## Sprint 1 release acceptance (historical)
+
 Sprint 1 release acceptance. The owner reports manual browser acceptance passed 8/8 checks on 2026-12-15, including keyboard navigation, focus indicators, responsive layouts, external links, and resume print pagination. Owner factual/confidentiality review and publication approval are complete. Release execution is still pending.
 
 ## Positioning and content
