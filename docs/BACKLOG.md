@@ -18,7 +18,7 @@ Priorities: **P0** = required foundation or release gate; **P1** = core sprint o
 
 | ID | Priority | Work item | Status | Completion evidence |
 |---|---|---|---|---|
-| S2-01 | P1 | Reposition homepage hero and add verified career highlights | Implemented; owner-reported manual QA passed | Requested headline retained; supplied introduction and supporting paragraph added; five existing verified claims presented in one section; 14/14 manual browser acceptance tests passed per owner |
-| S2-02 | P1 | Reorder homepage sections, navigation, and education | Implemented; owner-reported manual QA passed | Section order and nav anchors updated; education is separate; existing project links and case-study order retained; 14/14 manual browser acceptance tests passed per owner |
-| S2-03 | P1 | Align resume summary and document Sprint 2 delivery | Implemented | Resume summary updated without changing employment facts; Sprint 2 state and records added while retaining Sprint 1 history |
-| S2-04 | P0 | Run local structural checks and obtain owner approval before publication | Final validation complete; 5/5 approval items confirmed | Local structural/privacy/whitespace checks passed; owner reports 14/14 manual tests passed and confirms all five approval items. Publication is approved following final validation; release actions remain out of scope |
+| S2-01 | P1 | Reposition homepage hero and add verified career highlights | Complete | Requested headline retained; supplied introduction and supporting paragraph added; five existing verified claims presented in one section; owner reports 14/14 manual acceptance tests passed |
+| S2-02 | P1 | Reorder homepage sections, navigation, and education | Complete | Section order and nav anchors updated; education is separate; existing project links and case-study order retained |
+| S2-03 | P1 | Align resume summary and document Sprint 2 delivery | Complete | Resume summary aligned without changing career facts; Sprint 2 records updated while preserving Sprint 1 history |
+| S2-04 | P0 | Run local structural checks and obtain owner approval before publication | Closed | Owner confirms 5/5 approval items, v1.1.0 deployed, and 6/6 production smoke tests passed; no blockers reported. Final local structural/privacy/whitespace checks passed |

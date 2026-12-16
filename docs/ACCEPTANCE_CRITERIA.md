@@ -22,8 +22,11 @@
 - [x] Owner reports all 14 manual browser acceptance tests passed (14/14).
 - [x] Owner confirms all five approval items for Sprint 2.
 - [x] Publication is approved following final release validation.
-- [x] No commit, tag, push, or publication occurs as part of this preparation.
-- [x] Final release validation completed; no validation blockers remain. The v1.1.0 tag is absent locally and remotely; tag creation and other release actions remain outside this task.
+- [x] Owner confirms release v1.1.0 was successfully deployed.
+- [x] Owner reports all six production smoke tests passed (6/6).
+- [x] Sprint 2 status is CLOSED; no outstanding blockers are reported.
+- [x] This closeout changes documentation only; production website content and existing release tags are unchanged.
+- [x] No additional release tag was created, and no commit or push was performed.
 
 ## Sprint 1 release acceptance (historical)
 

@@ -4,7 +4,7 @@
 **Branch:** `feature/portfolio-sprint-2`
 **Goal:** Sharpen career positioning, surface verified highlights earlier, and improve conversion through a clearer homepage hierarchy while retaining the static architecture and dark identity.
 
-**Current phase:** Implementation and final local validation are complete. The owner reports 14/14 manual browser acceptance tests passed and confirms all five approval items; publication is approved following final release validation. Release execution is outside this task; the previously released v1.0.0 remains unchanged.
+**Current phase:** CLOSED. The owner confirms v1.1.0 was successfully deployed, 14/14 manual acceptance tests and 6/6 production smoke tests passed, all five approval items are confirmed, and no outstanding blockers remain. Sprint 1 and v1.0.0 are preserved.
 
 ## Sprint 2 objectives
 
@@ -20,9 +20,9 @@
 
 In scope: homepage content hierarchy, navigation, compact education content, resume summary alignment, responsive styling, and relevant project documentation.
 
-Out of scope: changing the static GitHub Pages architecture, adding dependencies, modifying Digital Business Suite source, fabricating claims, external AI calls, and committing, tagging, pushing, or publishing.
+Out of scope: changing the static GitHub Pages architecture, adding dependencies, modifying Digital Business Suite source, fabricating claims, external AI calls, or creating another release tag.
 
-Owner approval for the Sprint 2 presentation is confirmed, with publication authorized following final validation. No commit, tag, push, or publication is performed during this preparation. See `docs/ACCEPTANCE_CRITERIA.md` for the completion and release checklist.
+Owner approval for the Sprint 2 presentation and deployment is confirmed. This closeout records the owner-reported production results only; it does not modify production website content or release tags. No commit or push is performed. See `docs/ACCEPTANCE_CRITERIA.md` for the completion record.
 
 ## Sprint 1 record (preserved)
 

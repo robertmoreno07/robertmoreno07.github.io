@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-16 — Portfolio Sprint 2 v1.1.0 deployment and closure
+
+- Recorded the owner's confirmation that v1.1.0 was successfully deployed, 14/14 manual acceptance tests passed, all five approval items were confirmed, and all 6/6 production smoke tests passed.
+- Recorded Sprint 2 as CLOSED with no outstanding blockers reported.
+- Updated cumulative Sprint 2 session usage to 4.03 AIC as owner-reported, superseding the earlier 2.21 AIC interim report without estimating or adding further usage.
+- Closeout changes documentation only; production website content and release tags were not changed. No commit or push was performed.
+
 ## 2026-12-16 — Portfolio Sprint 2 v1.1.0 release preparation
 
 - Recorded owner-reported manual browser acceptance of 14/14 tests and confirmation of all five owner approval items.
